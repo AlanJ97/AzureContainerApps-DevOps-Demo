@@ -132,7 +132,7 @@ jobs:
         run: bandit -r app/ -f json -o bandit-results.json || true
       
       - name: Upload Bandit Results
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: bandit-security-report
@@ -221,7 +221,7 @@ jobs:
             -v
       
       - name: Upload Coverage Report
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage-report
@@ -230,7 +230,7 @@ jobs:
             htmlcov/
       
       - name: Upload Test Results
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         if: always()
         with:
           name: test-results
